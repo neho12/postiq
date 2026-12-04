@@ -1,0 +1,5 @@
+{
+  "name": "postiq-mods",
+  "owner": { "name": "neho12" },
+  "plugins": [{ "name": "model-router", "source": "./plugins/model-router" }]
+}

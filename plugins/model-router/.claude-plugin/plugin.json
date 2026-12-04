@@ -1,0 +1,1 @@
+{ "name": "model-router", "version": "0.1.0", "description": "Routes simple prompts to cheaper models (Haiku/Sonnet) and keeps complex work on the session's main model" }
