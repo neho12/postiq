@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "postiq-mods": { "source": { "source": "github", "repo": "neho12/postiq" } }
+  },
+  "enabledPlugins": { "model-router@postiq-mods": true }
+}

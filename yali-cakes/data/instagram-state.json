@@ -1,1 +1,13 @@
-{"processed": [], "since": "2026-11-30T10:11:12Z"}
+{
+ "processed": [],
+ "proposed": [
+  "18122118257615880",
+  "18136980013738962",
+  "18151913236602920",
+  "18222010663359972",
+  "18038621048887543",
+  "17896880829436722"
+ ],
+ "since": "2026-12-06T10:50:00+02:00",
+ "notes": "proposed = Instagram post/story ids already offered to Yahli; never offer again"
+}

@@ -30,6 +30,10 @@ WORKSHOP_ALTS = {
     "35bea2a951ce2d28337780401eec03e7.webp": "שולחן סדנה ורוד עם קופסאות בנטו, שקיות קרם וקישוטים",
 }
 
+bento_examples = "".join(
+    f'<li><img src="../assets/{i["file"]}" alt="{html.escape(i["alt"])}" width="1200" height="1200" loading="lazy" decoding="async"></li>'
+    for i in [g for g in gallery if g["cat"] == "bento"][:6])
+
 for p in PAGES:
     url = f"{SITE}/{p['slug']}/"
     pics = [(f, alt or WORKSHOP_ALTS.get(f, p["short"])) for f, alt in photos(p["photos"])]
@@ -64,7 +68,7 @@ for p in PAGES:
 {tiles}
 </ul></section>
 <article class="yp-article">
-{p["body"].strip()}
+{p["body"].strip().replace("{BENTO_EXAMPLES}", bento_examples)}
 <h2>שאלות נפוצות</h2>
 {faq}
 <div class="yp-article-cta">
